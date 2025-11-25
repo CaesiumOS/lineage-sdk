@@ -1,6 +1,6 @@
 /*
  * SPDX-FileCopyrightText: 2011-2015 CyanogenMod Project
- * SPDX-FileCopyrightText: 2017-2025 LineageOS Project
+ * SPDX-FileCopyrightText: 2017-2025 The LineageOS Project
  * SPDX-License-Identifier: Apache-2.0
  */
 

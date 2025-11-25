@@ -41,7 +41,7 @@ import java.util.HashMap;
 import java.util.List;
 
 /**
- * Manages access to LineageOS hardware extensions
+ * Manages access to CaesiumOS hardware extensions
  *
  *  <p>
  *  This manager requires the HARDWARE_ABSTRACTION_ACCESS permission.
