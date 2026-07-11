@@ -5,7 +5,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="CaesiumOS_system_label">Anagraw n CaesiumOS</string>
+    <string name="lineageos_system_label">Anagraw n CaesiumOS</string>
     <string name="permlab_modifyProfiles">snifel imaɣnuyen unagraw</string>
     <string name="permdesc_modifyProfiles">Sireg asnas ad-isnifel imaɣnuyen unagraw.</string>
     <string name="profileNameDefault">Prédéfini(e)</string>

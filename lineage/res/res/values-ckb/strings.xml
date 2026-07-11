@@ -5,7 +5,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="CaesiumOS_system_label">سیستمی CaesiumOS</string>
+    <string name="lineageos_system_label">سیستمی CaesiumOS</string>
     <string name="permlab_modifyProfiles">دەستکاریکردنی پرۆفایلەکانی سیستم</string>
     <string name="permdesc_modifyProfiles">ڕێگە بە بەرنامە دەدات کە پرۆفایلەکانی سیستم دەستکاری بکات.</string>
     <string name="permlab_useHardwareFramework">بەکارهێنانی چوارچێوەی ڕەقەکاڵا</string>

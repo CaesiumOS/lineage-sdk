@@ -5,7 +5,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="CaesiumOS_system_label">Sistema CaesiumOS</string>
+    <string name="lineageos_system_label">Sistema CaesiumOS</string>
     <string name="permlab_modifyProfiles">modificación de los perfiles del sistema</string>
     <string name="permdesc_modifyProfiles">Permite qu\'una aplicación modifique los perfiles del sistema.</string>
     <string name="permlab_useHardwareFramework">usu del framework del hardware</string>
